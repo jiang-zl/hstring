@@ -1,0 +1,4 @@
+/root/jiangzl/hstring/build/CMakeFiles/edit_cache.dir
+/root/jiangzl/hstring/build/CMakeFiles/rebuild_cache.dir
+/root/jiangzl/hstring/build/CMakeFiles/test_hstring.dir
+/root/jiangzl/hstring/build/CMakeFiles/hstring_lib.dir

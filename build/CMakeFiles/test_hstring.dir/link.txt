@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/test_hstring.dir/tests/test_hstring.cpp.o  -o test_hstring  libhstring_lib.a 

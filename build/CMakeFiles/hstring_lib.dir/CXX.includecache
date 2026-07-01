@@ -1,0 +1,28 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/root/jiangzl/hstring/hstring.cc
+hstring.h
+/root/jiangzl/hstring/hstring.h
+
+/root/jiangzl/hstring/hstring.h
+utils/str_util.hpp
+/root/jiangzl/hstring/utils/str_util.hpp
+new
+-
+
+/root/jiangzl/hstring/utils/buffer.hpp
+cstddef
+-
+
+/root/jiangzl/hstring/utils/str_util.hpp
+buffer.hpp
+/root/jiangzl/hstring/utils/buffer.hpp
+cstring
+-
+
