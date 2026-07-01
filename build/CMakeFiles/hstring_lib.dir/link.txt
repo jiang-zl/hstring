@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhstring_lib.a  CMakeFiles/hstring_lib.dir/hstring.cc.o
+/usr/bin/ranlib libhstring_lib.a
